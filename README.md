@@ -8,17 +8,19 @@ power toggle.
 
 <p align="center"><img src="photos/01-hero.jpg" width="45%"> <img src="photos/02-front-spectrum.jpg" width="45%"></p>
 
+<p align="center"><img src="photos/10-back-open.jpg" width="30%"> <img src="photos/11-inside-carrier.jpg" width="30%"> <img src="photos/12-inside-pi.jpg" width="30%"><br>
+<em>The back: clear cover over the carrier board, ESP32-S3, Pi and harness</em></p>
+
 [![Demo video: touch screen and LED panel in use](photos/demo-poster.jpg)](photos/demo.mp4)
 **▶ [Demo video](photos/demo.mp4)** (touch screen, Builder, panel looks) · [Inside walk-around](photos/inside.mp4)
 
-<details><summary>More photos: panel looks, screens, inside</summary>
+<details><summary>More photos: panel looks and screens</summary>
 
 | | | |
 |---|---|---|
 | ![](photos/03-front-flame.jpg) | ![](photos/04-look-waveform.jpg) | ![](photos/05-look-lines.jpg) |
 | ![](photos/06-look-gif.jpg) | ![](photos/07-screen-now-playing.jpg) | ![](photos/08-screen-recently-played.jpg) |
-| ![](photos/09-screen-builder.jpg) | ![](photos/10-back-open.jpg) | ![](photos/11-inside-carrier.jpg) |
-| ![](photos/12-inside-pi.jpg) | | |
+| ![](photos/09-screen-builder.jpg) | | |
 
 </details>
 
