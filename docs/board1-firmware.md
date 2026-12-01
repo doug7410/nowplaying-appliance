@@ -12,11 +12,12 @@ audio-reactive WLED, branch `mdev`) with these additions:
 | `pio-scripts/patch_audioreactive.py` | Re-applies a vendored, DSP-patched copy of the audio-reactive usermod after every clean |
 | `board1-config/provision-board1.sh` | Post-flash provisioning of everything that lives in WLED's runtime config |
 
-> **Not yet public.** The fork and the vendored assets it pulls from the appliance repo
-> (`audio_reactive.h`, the Mountain palette/preset, the Keybeat GIF presets) have not been
-> pushed to GitHub yet. Everything below is the exact recipe that builds the shipping
-> board, written so it works unchanged once they are. The upstream WLED-MM build alone
-> will drive the panel but will not ingest, show lyrics, or talk to the Pi.
+> **Source:** the fork is [Kiwi-Tech-Lab-DNA/WLED-MM](https://github.com/Kiwi-Tech-Lab-DNA/WLED-MM/tree/nowplaying),
+> branch `nowplaying`. The vendored assets it pulls in (`audio_reactive.h`, the Mountain
+> palette/preset, the Keybeat GIF presets) are in
+> [Kiwi-Tech-Lab-DNA/nowplaying](https://github.com/Kiwi-Tech-Lab-DNA/nowplaying); clone it
+> next to the fork as `../nowplaying`. The upstream WLED-MM build alone will drive the
+> panel but will not ingest, show lyrics, or talk to the Pi.
 
 ## Prerequisites
 

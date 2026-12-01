@@ -64,20 +64,23 @@ list is the full appliance.
 5. [`docs/board2-display.md`](docs/board2-display.md): image the Pi, run `provision.sh`
    in `display/`. Play a song in the room.
 
-## Status and what is not here yet
+## Status
 
 This is a working one-off appliance and the design for a small hand-built batch. Every
 board in `hardware/` has been fabbed and passes ERC/DRC with zero violations; the pin
 maps and current budgets are measured on the bench, not estimated.
 
-Two source trees the build depends on are **not published yet**:
+## Repos you need
 
-- **The Board 1 firmware** is a fork of [WLED-MM](https://github.com/MoonModules/WLED-MM)
-  carrying a `room_mic_uploader` usermod, the Keybeat and lyrics looks, and the HUB75 pin
-  map. [`docs/board1-firmware.md`](docs/board1-firmware.md) documents the build exactly
-  so it can be reproduced once the fork is pushed.
-- **The cloud service** (Laravel + `songrec`). Its HTTP contract is documented in
-  [`docs/cloud.md`](docs/cloud.md); the display app in `display/` codes against it.
+Start here; everything else is linked below.
+
+| Repo | What |
+|---|---|
+| [nowplaying-appliance](https://github.com/doug7410/nowplaying-appliance) (this one) | BOM, assembly, hardware, build guides, Board 2 LVGL display app |
+| [Kiwi-Tech-Lab-DNA/WLED-MM](https://github.com/Kiwi-Tech-Lab-DNA/WLED-MM/tree/nowplaying), branch `nowplaying` | Board 1 firmware: the WLED-MM fork with the `room_mic_uploader` usermod, Keybeat and lyrics looks, HUB75 pin map |
+| [Kiwi-Tech-Lab-DNA/nowplaying](https://github.com/Kiwi-Tech-Lab-DNA/nowplaying) | Firmware support files the fork pulls in (vendored `audio_reactive.h`, palettes, Keybeat GIFs) plus the design notes |
+| [Kiwi-Tech-Lab-DNA/nowplaying-cloud](https://github.com/Kiwi-Tech-Lab-DNA/nowplaying-cloud) | The cloud recognition service (Laravel + `songrec`) |
+| [Kiwi-Tech-Lab-DNA/nowplaying-slint](https://github.com/Kiwi-Tech-Lab-DNA/nowplaying-slint) | Board 2 display app in Slint, the one running on the prototype today; an alternative to `display/` |
 
 ## License
 

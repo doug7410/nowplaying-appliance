@@ -7,9 +7,9 @@ Shazam client), derives per-appliance now-playing state, enriches it in a queue 
 Cloudinary), and serves it back over five HTTP endpoints. One instance serves any number
 of appliances; each appliance is a tenant identified by its bearer token.
 
-> **Not yet public.** The service source is not published. This page documents the
-> contract the boards are built against and what running an instance involves, so the
-> rest of the build is reproducible the day it is.
+> **Source:** [Kiwi-Tech-Lab-DNA/nowplaying-cloud](https://github.com/Kiwi-Tech-Lab-DNA/nowplaying-cloud).
+> This page documents the contract the boards are built against and what running an
+> instance involves.
 
 ## Running an instance
 
