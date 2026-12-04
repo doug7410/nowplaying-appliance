@@ -62,6 +62,7 @@ derives all state server-side; the boards render dumb.
 | `hardware/knob-board/` | KiCad source + zip for the 3-encoder front-panel PCB. Also the front-panel drilling template |
 | `hardware/mic-board/` | KiCad source + zip for the INMP441 breakout adapter |
 | `hardware/panelboard/` + [`docs/panelboard.md`](docs/panelboard.md) | **The minimal build:** a standalone HUB75 driver board for a stock ESP32-WROOM-32 dev board, runs upstream WLED-MM unmodified. Just the LED matrix, none of the rest |
+| [`docs/mini.md`](docs/mini.md) | **The mini:** a spare carrier + S3, a 32×16 panel, the mic and a back glow strip. No Pi, no cloud, no WiFi; plug in and it cycles the guitar's looks |
 | [`docs/led-strip.md`](docs/led-strip.md) | **Option:** an addressable glow strip behind a diffuser back cover, driven by the same WLED instance as the panel. No carrier change; costs the three knob pushes |
 | `display/` | The Board 2 display app (LVGL, C++). Runs on the Pi via DRM/KMS, and on a desktop as an SDL simulator |
 
