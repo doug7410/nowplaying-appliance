@@ -96,7 +96,7 @@ do anything.
    strip's effect in the web UI (the segment starting at 2048) and it sticks.
 
 The provisioning script (`board1-config/provision-board1.sh`) writes both buses and the
-limiter; set `STRIP_LEN` to your pixel count (default 158). The ABL ignores the HUB75
+limiter; set `STRIP_LEN` to your pixel count (default 206). The ABL ignores the HUB75
 bus, so the limit applies to the strip alone.
 
 ## Power budget
